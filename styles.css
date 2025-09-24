@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-family: 'Josafronde', sans-serif; 
+    font-size: 100%;
+    text-align: center;
+    color: rgb(17, 206, 17);
+}
+
+#glow {
+    max-width: 7%;
+    height: auto;
+    display: block;
+    margin: 1rem auto;
+}
+
+body {
+    font-family: 'Josafronde', sans-serif; 
+    font-weight: bolder;
+    color: hsl(150, 1%, 58%);
+    background-image: url(flou.gif); /*https://i.pinimg.com/736x/00/2e/7a/002e7abea181de102d72c8f80f0c6b78.jpg */
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap : 1rem;
+}
+
+a {
+    color: rgb(148, 148, 148);
+    text-decoration: none;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap : 1rem;
+}
+
+button {
+    background-color: white;
+    font-family: inherit;
+    font-weight: bolder;
+    width: 90%;
+    border: none;
+    border-radius: 2rem;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    opacity: 60%;
+    transition: opacity 400ms ease-in-out;  
+}
+
+button a {
+    padding: 2rem 2rem;
+    display: block;
+    height: 100%;
+    width: 100%;
+    cursor: url("cursor.png"), pointer;
+}
+
+button:hover {
+    opacity: 80%;
+}
+
+footer{
+    font-size: 150%;
+    margin-bottom: 5rem;
+}
